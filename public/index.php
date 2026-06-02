@@ -1,19 +1,5 @@
 <?php
 
-$storagePath = __DIR__.'/../storage/framework';
-
-if (!is_dir($storagePath.'/views')) {
-    mkdir($storagePath.'/views', 0755, true);
-}
-
-if (!is_dir($storagePath.'/cache')) {
-    mkdir($storagePath.'/cache', 0755, true);
-}
-
-if (!is_dir($storagePath.'/sessions')) {
-    mkdir($storagePath.'/sessions', 0755, true);
-}
-
 use Illuminate\Foundation\Application;
 use Illuminate\Http\Request;
 
